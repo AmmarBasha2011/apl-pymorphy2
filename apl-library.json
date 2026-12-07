@@ -1,0 +1,20 @@
+{
+  "name": "pymorphy2",
+  "package": "pymorphy2",
+  "version": "1.0.0",
+  "title": "مكتبة pymorphy2 — مكتبة pymorphy2 للغة APL للغة APL",
+  "description": "مكتبة pymorphy2 للغة APL. كلمات عربية للغة APL تلف حزمة pymorphy2.",
+  "entry": "pymorphy2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymorphy2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymorphy2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymorphy2"
+}
