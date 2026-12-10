@@ -3,7 +3,7 @@
  "package": "pymorphy2",
  "version": "1.0.0",
  "title": "مكتبة pymorphy2 للغة APL",
- "description": "مكتبة pymorphy2 للغة APL. كلمات عربية للغة APL تلف حزمة pymorphy2.",
+ "description": "تحليل صرف اللغة الروسية بأسماء عربية: الإعراب والتصريف والوسوم.",
  "entry": "pymorphy2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
